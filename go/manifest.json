@@ -8,7 +8,7 @@
    "audience": "teacher",
    "key_hash": "3c2ce8c502738d5e"
   },
-  "activity-2-a-day-in-the-amazon-forest-notebook": {
+  "activity-2-how-and-why-do-trees-use-water-notebook": {
    "audience": "shared",
    "key_hash": "21b61c0bbbebe123"
   },
@@ -16,17 +16,17 @@
    "audience": "teacher",
    "key_hash": "adcf8118275ff02f"
   },
-  "activity-3-drought-in-amazon-notebook": {
+  "activity-3-how-does-transpiration-differ-between-tree-species-notebook": {
    "audience": "shared",
-   "key_hash": "46daf159f0521b70"
+   "key_hash": "870dbbaff24911d8"
   },
   "activity-3-teacher-slides-slides": {
    "audience": "teacher",
    "key_hash": "239e578321a85f17"
   },
-  "activity-4-analyses-of-xylem-data-notebook": {
+  "activity-4-how-do-trees-control-water-loss-notebook": {
    "audience": "shared",
-   "key_hash": "28f79a3b8e7b4945"
+   "key_hash": "73ca504fa2cab144"
   },
   "activity-4-teacher-slides-slides": {
    "audience": "teacher",
@@ -55,6 +55,10 @@
   "talking-trees-teacher-quick-guide-flow-doc": {
    "audience": "teacher",
    "key_hash": "65d57d668a7c7291"
+  },
+  "teacher-guide-running-the-notebooks-with-your-class-notebook": {
+   "audience": "teacher",
+   "key_hash": "e70c5881c37d1e1b"
   }
  },
  "retired": {
@@ -66,13 +70,25 @@
    "audience": "teacher",
    "key_hash": "47d3b195e6a81bb3"
   },
+  "activity-2-a-day-in-the-amazon-forest-notebook": {
+   "audience": "shared",
+   "key_hash": "21b61c0bbbebe123"
+  },
   "activity-2-talking-trees-teacher-slides-slides": {
    "audience": "teacher",
    "key_hash": "848245adb4eaa8cb"
   },
+  "activity-3-drought-in-amazon-notebook": {
+   "audience": "shared",
+   "key_hash": "46daf159f0521b70"
+  },
   "activity-3-talking-trees-teacher-slides-slides": {
    "audience": "teacher",
    "key_hash": "33a05be4593b3e98"
+  },
+  "activity-4-analyses-of-xylem-data-notebook": {
+   "audience": "shared",
+   "key_hash": "28f79a3b8e7b4945"
   },
   "activity-4-talking-trees-teacher-slides-slides": {
    "audience": "teacher",
