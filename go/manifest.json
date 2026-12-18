@@ -32,17 +32,17 @@
    "audience": "teacher",
    "key_hash": "45708ad06a5c7a3b"
   },
-  "activity-5-stomata-analysis-notebook": {
+  "activity-5-how-does-xylem-affect-transpiration-and-vulnerability-to-drought-note": {
    "audience": "shared",
-   "key_hash": "e3d3b9018cf987b9"
+   "key_hash": "c26d13049e8c78b9"
   },
   "activity-5-teacher-slides-slides": {
    "audience": "teacher",
    "key_hash": "3ee9899f7c1eaf1a"
   },
-  "activity-6-drought-recovery-notebook": {
+  "activity-6-how-do-trees-respond-to-drought-and-recover-afterward-notebook": {
    "audience": "shared",
-   "key_hash": "addc279c72565522"
+   "key_hash": "71372231df5140c5"
   },
   "activity-6-teacher-slides-slides": {
    "audience": "teacher",
@@ -94,9 +94,17 @@
    "audience": "teacher",
    "key_hash": "aafcca848bfc6f37"
   },
+  "activity-5-stomata-analysis-notebook": {
+   "audience": "shared",
+   "key_hash": "e3d3b9018cf987b9"
+  },
   "activity-5-talking-trees-teacher-slides-slides": {
    "audience": "teacher",
    "key_hash": "4884fe3755655944"
+  },
+  "activity-6-drought-recovery-notebook": {
+   "audience": "shared",
+   "key_hash": "addc279c72565522"
   },
   "activity-6-talking-trees-teacher-slides-slides": {
    "audience": "teacher",

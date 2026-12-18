@@ -2,7 +2,7 @@
   "jupyter-config-data": {
     "appName": "JupyterLite",
     "appUrl": "./lab",
-    "appVersion": "0.8.8",
+    "appVersion": "0.9.0",
     "baseUrl": "./",
     "contentsAllJsonFile": "all.json",
     "defaultKernelName": "python",
@@ -10,7 +10,7 @@
     "federated_extensions": [
       {
         "extension": "./extension",
-        "load": "static/remoteEntry.00816902a42faec7.js",
+        "load": "static/remoteEntry.84d2009572ef3fd9.js",
         "name": "@jupyterlite/pyodide-kernel-extension"
       },
       {
@@ -399,18 +399,18 @@
     "litePluginSettings": {
       "@jupyterlite/pyodide-kernel-extension:kernel": {
         "pipliteUrls": [
-          "./extensions/@jupyterlite/pyodide-kernel-extension/static/pypi/all.json?sha256=8fae40ca15b9e2543b8963c3432b5016c8df319be0689d2b2694b9e5de701e9a"
+          "./extensions/@jupyterlite/pyodide-kernel-extension/static/pypi/all.json?sha256=f5278ab615f71beeb2cdb3d127afaa5dc1e999376771e0b8804105afe2f2e82a"
         ]
       }
     },
     "versionInfo": {
       "@jupyter-notebook/application": {
         "label": "Jupyter Notebook",
-        "version": "7.6.6"
+        "version": "7.7.0"
       },
       "@jupyterlab/application": {
         "label": "JupyterLab",
-        "version": "4.6.7"
+        "version": "4.7.0"
       }
     }
   },
