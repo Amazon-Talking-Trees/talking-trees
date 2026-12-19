@@ -1,12 +1,12 @@
 {
  "items": {
-  "activity-1-drought-in-the-amazon-notebook": {
-   "audience": "shared",
-   "key_hash": "af8204efd7500b7c"
-  },
   "activity-1-teacher-slides-slides": {
    "audience": "teacher",
    "key_hash": "3c2ce8c502738d5e"
+  },
+  "activity-1-what-does-a-drought-look-like-in-the-amazon-forest-notebook": {
+   "audience": "shared",
+   "key_hash": "af8204efd7500b7c"
   },
   "activity-2-how-and-why-do-trees-use-water-notebook": {
    "audience": "shared",
@@ -65,6 +65,10 @@
   "activity-1-drought-in-amazon-notebook": {
    "audience": "shared",
    "key_hash": "6550ea3107e416bc"
+  },
+  "activity-1-drought-in-the-amazon-notebook": {
+   "audience": "shared",
+   "key_hash": "af8204efd7500b7c"
   },
   "activity-1-talking-trees-teacher-slides-slides": {
    "audience": "teacher",
